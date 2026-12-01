@@ -17,8 +17,8 @@ Actualmente estoy profundizando en el **control de versiones con Git y GitHub**,
 
 ## Proyectos o prácticas
 
-- **Horizonte Travel:** Práctica de estructura y documentación web estática utilizando HTML5, CSS3 y JavaScript.
-- **Despliegue y auditoría de aplicaciones web PHP/MySQL:** Instalación en entorno local XAMPP, configuración segura separada de credenciales, verificación de endpoints REST y elaboración de informes técnicos de incidencias.
+- **Pulso Local (v1.0.0-rc1):** Despliegue en entorno local XAMPP y auditoría funcional, de seguridad y rendimiento REST de un portal web de noticias en PHP y MySQL.
+- **Biblioteca Atlas (v1.0.0-rc1):** Verificación de versión candidata, depuración de esquema SQL, control de transacciones y pruebas de autorización por roles.
 
 ## Recursos o enlaces
 
