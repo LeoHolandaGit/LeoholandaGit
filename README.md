@@ -16,7 +16,7 @@ Estudiante del módulo de **Implantación de Aplicaciones Web**, enfocado en el 
 
 ### 🗄️ Bases de datos
  
-![MySQL](https://img.shields.io/badge/mysql-%234479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MariaDB](https://img.shields.io/badge/mariadb-%23003545.svg?style=for-the-badge&logo=mariadb&logoColor=white)
+![MySQL](https://img.shields.io/badge/mysql-%234479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
  
 ### 🖥️ Servidores y entornos de desarrollo
  
